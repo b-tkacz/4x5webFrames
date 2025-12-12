@@ -1,0 +1,30 @@
+{
+  "name": "4x5webframes",
+  "version": "1.0.0",
+  "description": "a web app to add 4x5 borders to you pictures for posting on Instagram",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/b-tkacz/4x5webFrames.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/b-tkacz/4x5webFrames/issues"
+  },
+  "homepage": "https://github.com/b-tkacz/4x5webFrames#readme",
+  "dependencies": {
+    "exif-js": "^2.3.0",
+    "file-saver": "^2.0.5"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "jsdom": "^27.3.0",
+    "vitest": "^4.0.15"
+  }
+}
